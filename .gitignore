@@ -1,0 +1,34 @@
+# Build artifacts
+bin/
+obj/
+**/bin/
+**/obj/
+*.user
+*.suo
+*.userprefs
+
+# Visual Studio/JetBrains
+.vs/
+.idea/
+*.DotSettings.user
+
+# Logs
+*.log
+logs/
+
+# Coverage
+TestResult*
+coverage*
+*.coverage*
+*.opencover.xml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# AWS SAM
+.aws-sam/
+.sam-cache/
+
+# Node (if used later)
+node_modules/
